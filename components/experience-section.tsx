@@ -25,13 +25,13 @@ export function ExperienceSection() {
       type: "education",
       title: "B.Tech in Computer Engineering",
       organization: "Madan Mohan Malaviya College, Gorakhpur",
-      period: "2024 - Present",
-      status: "2nd Semester",
+      period: "2025 - Present",
+      status: "3rd Semester",
       description:
         "Currently pursuing Bachelor of Technology in Computer Engineering with focus on software development, algorithms, and system design.",
       icon: GraduationCap,
       color: "from-primary to-secondary",
-      achievements: ["CGPA: 8.5+", "Dean's List", "Programming Club Member"],
+      achievements: ["CGPA: 7.5+", "Dean's List", "Programming Club Member"],
     }
   ]
 
